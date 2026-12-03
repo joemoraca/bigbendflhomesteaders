@@ -1,0 +1,37 @@
+# Hugo version is pinned: see .hugo-version, HUGO_VERSION in Cloudflare Pages, and README.
+baseURL = "https://bigbendflhomesteaders.pages.dev/"
+locale = "en-US"
+title = "Big Bend FL Homesteaders"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Homesteading near Madison and Lee in Florida’s Big Bend: fruit and nut trees, grafting, off-grid solar, vegetable gardening, and local wild edibles in USDA zone 8b–9a."
+
+[markup.goldmark.renderer]
+  unsafe = true   # allows the yellow "draft" note boxes in content
+
+[[menus.main]]
+  name = "Orchard"
+  url = "/orchard/"
+  weight = 10
+[[menus.main]]
+  name = "Propagation"
+  url = "/propagation/"
+  weight = 20
+[[menus.main]]
+  name = "Off-Grid Solar"
+  url = "/solar/"
+  weight = 30
+[[menus.main]]
+  name = "Garden"
+  url = "/garden/"
+  weight = 40
+[[menus.main]]
+  name = "Wild Plants"
+  url = "/wild-plants/"
+  weight = 50
+[[menus.main]]
+  name = "About"
+  url = "/about/"
+  weight = 60

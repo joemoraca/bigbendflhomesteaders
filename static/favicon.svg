@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Big Bend FL Homesteaders">
+  <rect width="64" height="64" rx="12" fill="#2d3b28"/>
+  <circle cx="44" cy="18" r="8" fill="#e0a045"/>
+  <path d="M8 50c6-12 10-18 16-18s8 8 14 8 8-10 18-10" fill="none" stroke="#e8dcc4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 50c2-14 6-22 10-22 5 0 6 10 10 14 3 3 6 8 14 8" fill="none" stroke="#c4d0a8" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+{{ define "main" }}
+<main id="content">
+  <header class="hero"><div class="wrap">
+    <p class="kicker">{{ .Params.kicker }}</p>
+    <h1>{{ .Params.heading }}</h1>
+    <p class="lede">This is a working record of what grows, stores, and powers a homestead in the Suwannee country of north Florida — USDA zone 8b–9a, a little colder at ground level than the forecast likes to admit.</p>
+    <ul class="meta-row"><li>Madison &amp; Lee, Florida</li><li>USDA zone 8b–9a</li><li>Fruit &amp; nut trees</li><li>EG4 off-grid solar</li></ul>
+  </div></header>
+  <div class="wrap">
+    <article class="prose">{{ .Content }}</article>
+    <nav class="topic-grid" aria-label="Topics">
+      {{ range hugo.Data.topics }}<a class="topic-card" href="{{ .href }}"><h2>{{ .title }}</h2><p>{{ .blurb }}</p><span>Read this section →</span></a>{{ end }}
+    </nav>
+  </div>
+</main>
+{{ end }}
