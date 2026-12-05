@@ -1,7 +1,7 @@
 ---
 title: "Local Edible Wild Plants"
 kicker: "Flatwoods, sandhills, and river edges"
-description: "Local edible wild plants of Florida’s Big Bend, around Madison and Lee — identification first, then use."
+description: "Local edible wild plants of Florida’s Big Bend, in Madison County — identification first, then use."
 ---
 
 The woods and field edges around Madison and Lee hold a quiet larder: fruit, greens, nuts, and teas that already know this climate. Learning them is slower than planting a garden, and it should stay that way. A plant is not food until it has been identified with care, in the right season, from a clean place, and with respect for the land and for any rules that apply to foraging.
@@ -10,7 +10,7 @@ This section is meant for the plants of this part of the Big Bend — pine flatw
 
 <aside class="draft-note" role="note">
   <strong>Draft for Joe to fill in</strong>
-  Add species you actually know and use around Madison and Lee, with season, habitat, and how you identify them. Leave out anything you are not certain of. Never publish a look-alike without a warning.
+  Add species you actually know and use around Madison with season, habitat, and how you identify them. Leave out anything you are not certain of. Never publish a look-alike without a warning.
 </aside>
 
 ## Starter article: A cautious first list for this region

@@ -1,6 +1,6 @@
 ---
 title: "Big Bend FL Homesteaders"
-kicker: "Near Madison & Lee, Florida"
+kicker: "Near Madison, Florida"
 heading: "Homesteading in Florida’s Big Bend"
 ---
 

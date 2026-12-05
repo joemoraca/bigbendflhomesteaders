@@ -1,7 +1,7 @@
 ---
 title: "Orchard & Fruit Trees"
 kicker: "Zone 8b–9a · Big Bend"
-description: "Growing fruit and nut trees near Madison and Lee, Florida, where a hickory-grove weather station often reads about 7°F colder than the forecast."
+description: "Growing fruit and nut trees near Madison, Florida, where a hickory-grove weather station often reads about 7°F colder than the forecast."
 ---
 
 Fruit and nut trees are at the center of this homestead. In Florida’s Big Bend they have to handle a split personality: enough winter chill for peaches, pears, and pecans, and enough summer heat and humidity to test figs, persimmons, citrus, and anything with thin bark.

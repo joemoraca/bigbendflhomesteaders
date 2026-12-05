@@ -1,10 +1,10 @@
 ---
 title: "About"
 kicker: "Big Bend FL Homesteaders"
-description: "Who is behind Big Bend FL Homesteaders — a homestead near Madison and Lee, Florida, with fruit and nut trees, grafting, and off-grid solar."
+description: "Who is behind Big Bend FL Homesteaders — a homestead near Madison, Florida, with fruit and nut trees, grafting, and off-grid solar."
 ---
 
-This site is written from a homestead near Madison and Lee, in Florida’s Big Bend.
+This site is written from a homestead near Madison in Florida’s Big Bend.
 
 The work that shows up here starts with fruit and nut trees — growing them, and propagating and grafting them so a good variety does not have to be bought twice. The place is powered by an EG4 off-grid solar system. A weather station sits in the hickory grove; readings there often run about 7°F colder than the forecast, which is useful to know when a late frost is in question.
 

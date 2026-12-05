@@ -1,7 +1,7 @@
 ---
 title: "Vegetable Gardening"
 kicker: "A north Florida calendar"
-description: "Vegetable gardening in Florida’s Big Bend, near Madison and Lee, in USDA zone 8b–9a."
+description: "Vegetable gardening in Florida’s Big Bend, near Madison, in USDA zone 8b–9a."
 ---
 
 Vegetable gardening in the Big Bend is backwards from much of the country, and it works better once that is accepted. The generous season is fall through early spring. Days are mild, insect pressure eases, and greens, roots, brassicas, peas, onions, and potatoes can do real work. Summer is possible, but it is a narrower set of crops — okra, sweet potatoes, southern peas, peppers that can take the humidity — and a fight with nematodes, weeds, and afternoon rain.

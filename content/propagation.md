@@ -1,7 +1,7 @@
 ---
 title: "Propagation & Grafting"
 kicker: "Raising trees at home"
-description: "Propagating and grafting fruit and nut trees on a Big Bend Florida homestead near Madison and Lee."
+description: "Propagating and grafting fruit and nut trees on a Big Bend Florida homestead in Madison County."
 ---
 
 A useful orchard in this climate is as much made as it is bought. Propagation and grafting are how a tree that already lives here — a neighbor’s fig, a pecan that crops, a persimmon that ripens before the birds take it — can be multiplied without starting from a catalog guess.
